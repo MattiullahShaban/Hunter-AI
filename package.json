@@ -1,0 +1,9 @@
+{
+  "name": "hunter-ai",
+  "private": true,
+  "scripts": {
+    "dev:web": "npm --prefix web run dev",
+    "dev:api": ".venv\\Scripts\\uvicorn app.main:app --reload --host 127.0.0.1 --port 8000 --app-dir backend",
+    "install:all": "npm --prefix web install && .venv\\Scripts\\pip install -r backend\\requirements.txt"
+  }
+}

@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+:root {
+  --ink: #10231c;
+  --forest: #1b4332;
+  --moss: #2d6a4f;
+  --leaf: #52b788;
+  --signal: #d4a017;
+  --paper: #f3f6f2;
+  --mist: #dce8df;
+  --line: rgba(16, 35, 28, 0.12);
+  --background: var(--paper);
+  --foreground: var(--ink);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-body);
+  --font-display: var(--font-display);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body), sans-serif;
+  min-height: 100vh;
+}
+
+.hero-grid {
+  background-image:
+    linear-gradient(120deg, rgba(82, 183, 136, 0.18), transparent 42%),
+    linear-gradient(rgba(16, 35, 28, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(16, 35, 28, 0.04) 1px, transparent 1px),
+    radial-gradient(ellipse 80% 60% at 70% 20%, rgba(212, 160, 23, 0.16), transparent 55%),
+    linear-gradient(180deg, #e8f0ea 0%, #f3f6f2 55%, #eef4ef 100%);
+  background-size: auto, 48px 48px, 48px 48px, auto, auto;
+}
+
+.brand-mark {
+  font-family: var(--font-display), sans-serif;
+  letter-spacing: -0.04em;
+}
+
+.score-pill {
+  font-variant-numeric: tabular-nums;
+}
